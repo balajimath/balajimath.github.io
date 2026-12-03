@@ -1138,6 +1138,12 @@ color: #ece5d8;
 
 .about-links { display: flex; flex-direction: column; gap: 0.7rem; }
 
+.cv-request > summary { list-style: none; cursor: pointer; }
+.cv-request > summary::-webkit-details-marker { display: none; }
+.cv-request > summary::after { content: "▾"; margin-left: auto; opacity: 0.7; }
+.cv-request[open] > summary::after { content: "▴"; }
+.cv-request-body { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.8rem 0 0 1rem; }
+.cv-request-note { font-size: 0.82rem; line-height: 1.5; color: #ece5d8; opacity: 0.85; margin: 0; }
 .about-link {
 display: flex; align-items: center; gap: 1rem;
 font-family: 'DM Mono', monospace;
@@ -1842,9 +1848,18 @@ Spotted a broken link or a missing file? Write to <a href="mailto:drbalajimath@g
 <span class="link-icon">📂</span> Study Materials
 </a>
 
-<a href="Balaji-CV-2026-December.pdf" class="about-link" target="_blank" rel="noopener">
-<span class="link-icon">📄</span> Download CV
+<details class="cv-request">
+<summary class="about-link"><span class="link-icon">📄</span> Request CV</summary>
+<div class="cv-request-body">
+<p class="cv-request-note">My CV is shared on request. Send a request by email or WhatsApp with your name, institution and purpose — I will share it once approved.</p>
+<a href="mailto:drbalajimath@gmail.com?subject=Request%20for%20CV%20-%20Dr.%20S.%20Balaji&amp;body=Dear%20Dr.%20Balaji%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20CV.%0A%0AName%3A%20%0AInstitution%3A%20%0APurpose%3A%20%0A%0ARegards" class="about-link">
+<span class="link-icon">✉</span> Request by Email
 </a>
+<a href="https://wa.me/919843508332?text=Dear%20Dr.%20Balaji%2C%20I%20would%20like%20to%20request%20a%20copy%20of%20your%20CV.%20Name%3A%20%20Institution%3A%20%20Purpose%3A%20" class="about-link" target="_blank" rel="noopener">
+<span class="link-icon">💬</span> Request on WhatsApp
+</a>
+</div>
+</details>
 
 </div>
 </div>
